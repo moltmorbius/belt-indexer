@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "ponder dev",
-    "start": "ponder start --schema ${RAILWAY_DEPLOYMENT_ID:-belt_indexer} --views-schema belt",
+    "start": "node scripts/railway-start.mjs",
     "serve": "ponder serve",
     "codegen": "ponder codegen"
   },
